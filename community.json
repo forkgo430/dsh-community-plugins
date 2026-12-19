@@ -1325,7 +1325,7 @@
     "descriptionEn": "Desktop control engine for Windows 10/11: gives AI sight and hands across screens, mouse and keyboard, windows, programs, virtual desktops, files, the registry and PowerShell. Ten MCP tools cover screen capture, keyboard and mouse input, windows, programs, system tasks, web reading, virtual desktops and isolated sessions, with a bundled skill and a native Rust core shipped as a single executable.",
     "repo": "https://github.com/forkgo430/dsh-gui-forkgo",
     "npm": "dsh-gui-forkgo",
-    "version": "2.2.0",
+    "version": "2.2.2",
     "category": "tools",
     "subcategory": "api"
   },
